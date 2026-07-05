@@ -1,3 +1,5 @@
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.0
-Date: ????
+Date: 2026-07-05
+  Changes:
+    - All planetary cubic science pack recipes require inverted microcubes instead of energized microcubes.
