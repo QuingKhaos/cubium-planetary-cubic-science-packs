@@ -1,6 +1,7 @@
 local khaoslib_list = require("__khaoslib__.list")
 local khaoslib_recipe = require("__khaoslib__.recipe")
 local khaoslib_sprites = require("__khaoslib__.sprites")
+local khaoslib_technology = require("__khaoslib__.technology")
 
 local cubic_science_packs = khaoslib_recipe.find(function(recipe)
   return recipe.name:match("science%-pack%-cubic") ~= nil
@@ -22,6 +23,14 @@ for _, pack in pairs(exluded_science_packs) do
 end
 
 for _, recipe in pairs(cubic_science_packs) do
+  if khaoslib_technology.exists(recipe) then
+    khaoslib_technology:load(recipe)
+      :set {icons = khaoslib_sprites.replace(data.raw["technology"][recipe].icons, {
+        ["__cubium__/graphics/technology/ultradense-technology.png"] = "__cubium__/graphics/technology/ultradense-technology-yellow.png",
+      })}
+      :commit()
+  end
+
   khaoslib_recipe:load(recipe)
     :replace_ingredient("energized-microcube", function(ingredient)
       ingredient.name = "inverted-microcube"

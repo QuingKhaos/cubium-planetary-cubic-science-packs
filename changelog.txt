@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.2
+Date: 2026-07-05
+  Changes:
+    - Replace energized microcube icon in cubic science pack technologies with inverted microcube icon too.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.1
 Date: 2026-07-05
   Bugfixes:

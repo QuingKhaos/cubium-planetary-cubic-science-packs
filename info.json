@@ -4,7 +4,7 @@
   "description": "All planetary cubic science pack recipes require inverted microcubes instead of energized microcubes now.",
   "author": "QuingKhaos",
   "homepage": "",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "factorio_version": "2.0",
   "dependencies": [
     "base >= 2.0.77",
