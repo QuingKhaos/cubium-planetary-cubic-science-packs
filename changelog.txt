@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2026-07-05
+  Bugfixes:
+    - Cubic promethium science pack returns energized shards, so it returns inverted shards instead now.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.0
 Date: 2026-07-05
   Changes:

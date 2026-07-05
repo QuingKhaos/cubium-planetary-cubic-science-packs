@@ -31,6 +31,10 @@ for _, recipe in pairs(cubic_science_packs) do
       result.name = "inverted-dormant-microcube"
       return result
     end)
+    :replace_result("energized-shards", function(result)
+      result.name = "inverted-shards"
+      return result
+    end)
     :set {icons = khaoslib_sprites.replace(data.raw["recipe"][recipe].icons, {
       ["__cubium__/graphics/icons/matter-cube.png"] = "__cubium__/graphics/icons/matter-cube-yellow.png",
     })}
