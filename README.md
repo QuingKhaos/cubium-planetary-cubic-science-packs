@@ -4,4 +4,4 @@
 
 # Cubium Planetary Cubic Science Packs Inconsistency Fix
 
-All planetary cubic science pack recipes require inverted microcubes instead of energized microcubes now.
+All planetary cubic science pack recipes require inverted microcubes instead of energized microcubes now. Except Lignumis.

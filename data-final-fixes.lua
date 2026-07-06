@@ -8,6 +8,9 @@ local cubic_science_packs = khaoslib_recipe.find(function(recipe)
 end)
 
 local exluded_science_packs = {
+  -- Lignumis
+  "wood",
+  "steam",
   -- Nauvis
   "automation",
   "logistic",
