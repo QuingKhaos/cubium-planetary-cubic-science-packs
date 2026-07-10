@@ -1,9 +1,9 @@
 {
   "name": "cubium-planetary-cubic-science-packs",
-  "title": "Cubium Planetary Cubic Science Packs Inconsistency Fix",
+  "title": "Cubium Planetary Cubic Science Packs",
   "description": "All planetary cubic science pack recipes require inverted microcubes instead of energized microcubes now. Except Lignumis.",
   "author": "QuingKhaos",
-  "homepage": "",
+  "homepage": "https://discord.gg/SYmkaDjFCt",
   "version": "1.1.0",
   "factorio_version": "2.0",
   "dependencies": [
